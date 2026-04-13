@@ -1,0 +1,482 @@
+{
+  "entries": [
+    {
+      "id": "kaze_navigating_fact",
+      "name": "kaze_navigating_fact",
+      "description": "检测玩家是否正在使用 KazeRoadGuide 导航",
+      "color": "#5843e6",
+      "icon": "mdi:navigation",
+      "className": "com.kazemar.typewriter.entries.fact.KazeNavigatingFactEntry",
+      "extension": "KazeRoadGuide",
+      "tags": ["readable-fact", "fact", "placeholder", "static", "entry"],
+      "dataBlueprint": {
+        "kind": "object",
+        "fields": {
+          "id": { "kind": "primitive", "type": "string" },
+          "name": { "kind": "primitive", "type": "string" },
+          "comment": {
+            "kind": "primitive",
+            "modifiers": [
+              { "name": "help", "data": "备注：说明此 Fact 的用途" },
+              { "name": "multiline", "data": null }
+            ],
+            "type": "string"
+          },
+          "group": {
+            "kind": "custom",
+            "modifiers": [
+              { "name": "entry", "data": "group" },
+              { "name": "help", "data": "留空则每位玩家独立分组" }
+            ],
+            "editor": "ref",
+            "shape": { "kind": "primitive", "type": "string" }
+          }
+        }
+      },
+      "contextKeys": [],
+      "modifiers": []
+    },
+    {
+      "id": "kaze_navigation_distance_fact",
+      "name": "kaze_navigation_distance_fact",
+      "description": "获取玩家当前导航的剩余距离",
+      "color": "#5843e6",
+      "icon": "mdi:map-marker-distance",
+      "className": "com.kazemar.typewriter.entries.fact.KazeNavigationDistanceFactEntry",
+      "extension": "KazeRoadGuide",
+      "tags": ["readable-fact", "fact", "placeholder", "static", "entry"],
+      "dataBlueprint": {
+        "kind": "object",
+        "fields": {
+          "id": { "kind": "primitive", "type": "string" },
+          "name": { "kind": "primitive", "type": "string" },
+          "comment": {
+            "kind": "primitive",
+            "modifiers": [
+              { "name": "help", "data": "备注：说明此 Fact 的用途" },
+              { "name": "multiline", "data": null }
+            ],
+            "type": "string"
+          },
+          "group": {
+            "kind": "custom",
+            "modifiers": [
+              { "name": "entry", "data": "group" },
+              { "name": "help", "data": "留空则每位玩家独立分组" }
+            ],
+            "editor": "ref",
+            "shape": { "kind": "primitive", "type": "string" }
+          }
+        }
+      },
+      "contextKeys": [],
+      "modifiers": []
+    },
+    {
+      "id": "kaze_navigation_progress_fact",
+      "name": "kaze_navigation_progress_fact",
+      "description": "获取玩家当前导航的完成进度百分比 (0-100)",
+      "color": "#5843e6",
+      "icon": "mdi:progress-check",
+      "className": "com.kazemar.typewriter.entries.fact.KazeNavigationProgressFactEntry",
+      "extension": "KazeRoadGuide",
+      "tags": ["readable-fact", "fact", "placeholder", "static", "entry"],
+      "dataBlueprint": {
+        "kind": "object",
+        "fields": {
+          "id": { "kind": "primitive", "type": "string" },
+          "name": { "kind": "primitive", "type": "string" },
+          "comment": {
+            "kind": "primitive",
+            "modifiers": [
+              { "name": "help", "data": "备注：说明此 Fact 的用途" },
+              { "name": "multiline", "data": null }
+            ],
+            "type": "string"
+          },
+          "group": {
+            "kind": "custom",
+            "modifiers": [
+              { "name": "entry", "data": "group" },
+              { "name": "help", "data": "留空则每位玩家独立分组" }
+            ],
+            "editor": "ref",
+            "shape": { "kind": "primitive", "type": "string" }
+          }
+        }
+      },
+      "contextKeys": [],
+      "modifiers": []
+    },
+    {
+      "id": "kaze_road_count_fact",
+      "name": "kaze_road_count_fact",
+      "description": "获取服务器中的道路总数",
+      "color": "#5843e6",
+      "icon": "mdi:road-variant",
+      "className": "com.kazemar.typewriter.entries.fact.KazeRoadCountFactEntry",
+      "extension": "KazeRoadGuide",
+      "tags": ["readable-fact", "fact", "placeholder", "static", "entry"],
+      "dataBlueprint": {
+        "kind": "object",
+        "fields": {
+          "id": { "kind": "primitive", "type": "string" },
+          "name": { "kind": "primitive", "type": "string" },
+          "comment": {
+            "kind": "primitive",
+            "modifiers": [
+              { "name": "help", "data": "备注：说明此 Fact 的用途" },
+              { "name": "multiline", "data": null }
+            ],
+            "type": "string"
+          },
+          "group": {
+            "kind": "custom",
+            "modifiers": [
+              { "name": "entry", "data": "group" },
+              { "name": "help", "data": "留空则每位玩家独立分组" }
+            ],
+            "editor": "ref",
+            "shape": { "kind": "primitive", "type": "string" }
+          }
+        }
+      },
+      "contextKeys": [],
+      "modifiers": []
+    },
+    {
+      "id": "kaze_start_navigation",
+      "name": "kaze_start_navigation",
+      "description": "启动 KazeRoadGuide 道路导航",
+      "color": "#D32F2F",
+      "icon": "mdi:navigation-variant",
+      "className": "com.kazemar.typewriter.entries.action.KazeStartNavigationActionEntry",
+      "extension": "KazeRoadGuide",
+      "tags": ["action", "triggerable", "trigger", "entry"],
+      "dataBlueprint": {
+        "kind": "object",
+        "fields": {
+          "id": { "kind": "primitive", "type": "string" },
+          "name": { "kind": "primitive", "type": "string" },
+          "criteria": {
+            "kind": "list",
+            "modifiers": [
+              { "name": "help", "data": "触发此动作前必须满足的条件" }
+            ],
+            "type": {
+              "kind": "object",
+              "fields": {
+                "fact": {
+                  "kind": "custom",
+                  "modifiers": [
+                    { "name": "entry", "data": "readable-fact" },
+                    { "name": "help", "data": "要检查的 Fact" }
+                  ],
+                  "editor": "ref",
+                  "shape": { "kind": "primitive", "type": "string" }
+                },
+                "operator": { "kind": "enum", "values": ["==", "<", ">", "<=", ">=", "!="] },
+                "value": {
+                  "kind": "custom",
+                  "default": 0,
+                  "editor": "var",
+                  "shape": { "kind": "primitive", "type": "integer" }
+                }
+              }
+            }
+          },
+          "modifiers": {
+            "kind": "list",
+            "modifiers": [
+              { "name": "help", "data": "触发后应用的修改器" }
+            ],
+            "type": {
+              "kind": "object",
+              "fields": {
+                "fact": {
+                  "kind": "custom",
+                  "modifiers": [
+                    { "name": "entry", "data": "writable-fact" },
+                    { "name": "help", "data": "要修改的 Fact" }
+                  ],
+                  "editor": "ref",
+                  "shape": { "kind": "primitive", "type": "string" }
+                },
+                "operator": { "kind": "enum", "values": ["=", "+", "-", "*"] },
+                "value": {
+                  "kind": "custom",
+                  "default": 0,
+                  "editor": "var",
+                  "shape": { "kind": "primitive", "type": "integer" }
+                }
+              }
+            }
+          },
+          "triggers": {
+            "kind": "list",
+            "modifiers": [
+              { "name": "help", "data": "此动作完成后触发的入口" }
+            ],
+            "type": {
+              "kind": "custom",
+              "modifiers": [{ "name": "entry", "data": "triggerable" }],
+              "editor": "ref",
+              "shape": { "kind": "primitive", "type": "string" }
+            }
+          },
+          "target": {
+            "kind": "custom",
+            "modifiers": [
+              { "name": "help", "data": "目标名称：道路 ID/名称、POI ID/名称，或坐标字符串" }
+            ],
+            "default": "",
+            "editor": "var",
+            "shape": { "kind": "primitive", "type": "string" }
+          },
+          "targetType": {
+            "kind": "custom",
+            "modifiers": [
+              { "name": "help", "data": "目标类型：road、poi、coord，或 auto（按 road -> poi -> coord 自动判断）" }
+            ],
+            "default": "road",
+            "editor": "var",
+            "shape": { "kind": "primitive", "type": "string" }
+          }
+        }
+      },
+      "contextKeys": [],
+      "modifiers": []
+    },
+    {
+      "id": "kaze_stop_navigation",
+      "name": "kaze_stop_navigation",
+      "description": "停止玩家当前的 KazeRoadGuide 导航",
+      "color": "#D32F2F",
+      "icon": "mdi:navigation-variant-off",
+      "className": "com.kazemar.typewriter.entries.action.KazeStopNavigationActionEntry",
+      "extension": "KazeRoadGuide",
+      "tags": ["action", "triggerable", "trigger", "entry"],
+      "dataBlueprint": {
+        "kind": "object",
+        "fields": {
+          "id": { "kind": "primitive", "type": "string" },
+          "name": { "kind": "primitive", "type": "string" },
+          "criteria": {
+            "kind": "list",
+            "modifiers": [
+              { "name": "help", "data": "触发此动作前必须满足的条件" }
+            ],
+            "type": {
+              "kind": "object",
+              "fields": {
+                "fact": {
+                  "kind": "custom",
+                  "modifiers": [
+                    { "name": "entry", "data": "readable-fact" },
+                    { "name": "help", "data": "要检查的 Fact" }
+                  ],
+                  "editor": "ref",
+                  "shape": { "kind": "primitive", "type": "string" }
+                },
+                "operator": { "kind": "enum", "values": ["==", "<", ">", "<=", ">=", "!="] },
+                "value": {
+                  "kind": "custom",
+                  "default": 0,
+                  "editor": "var",
+                  "shape": { "kind": "primitive", "type": "integer" }
+                }
+              }
+            }
+          },
+          "modifiers": {
+            "kind": "list",
+            "modifiers": [
+              { "name": "help", "data": "触发后应用的修改器" }
+            ],
+            "type": {
+              "kind": "object",
+              "fields": {
+                "fact": {
+                  "kind": "custom",
+                  "modifiers": [
+                    { "name": "entry", "data": "writable-fact" },
+                    { "name": "help", "data": "要修改的 Fact" }
+                  ],
+                  "editor": "ref",
+                  "shape": { "kind": "primitive", "type": "string" }
+                },
+                "operator": { "kind": "enum", "values": ["=", "+", "-", "*"] },
+                "value": {
+                  "kind": "custom",
+                  "default": 0,
+                  "editor": "var",
+                  "shape": { "kind": "primitive", "type": "integer" }
+                }
+              }
+            }
+          },
+          "triggers": {
+            "kind": "list",
+            "modifiers": [
+              { "name": "help", "data": "此动作完成后触发的入口" }
+            ],
+            "type": {
+              "kind": "custom",
+              "modifiers": [{ "name": "entry", "data": "triggerable" }],
+              "editor": "ref",
+              "shape": { "kind": "primitive", "type": "string" }
+            }
+          }
+        }
+      },
+      "contextKeys": [],
+      "modifiers": []
+    },
+    {
+      "id": "kaze_navigation_start_event",
+      "name": "kaze_navigation_start_event",
+      "description": "当玩家开始 KazeRoadGuide 导航时触发",
+      "color": "#FBB612",
+      "icon": "mdi:play-circle",
+      "className": "com.kazemar.typewriter.entries.event.KazeNavigationStartEventEntry",
+      "extension": "KazeRoadGuide",
+      "tags": ["event", "trigger", "entry"],
+      "dataBlueprint": {
+        "kind": "object",
+        "fields": {
+          "id": { "kind": "primitive", "type": "string" },
+          "name": { "kind": "primitive", "type": "string" },
+          "triggers": {
+            "kind": "list",
+            "modifiers": [
+              { "name": "help", "data": "此事件触发后执行的入口" }
+            ],
+            "type": {
+              "kind": "custom",
+              "modifiers": [{ "name": "entry", "data": "triggerable" }],
+              "editor": "ref",
+              "shape": { "kind": "primitive", "type": "string" }
+            }
+          }
+        }
+      },
+      "contextKeys": [],
+      "modifiers": []
+    },
+    {
+      "id": "kaze_navigation_arrive_event",
+      "name": "kaze_navigation_arrive_event",
+      "description": "当玩家到达导航目的地时触发",
+      "color": "#FBB612",
+      "icon": "mdi:flag-checkered",
+      "className": "com.kazemar.typewriter.entries.event.KazeNavigationArriveEventEntry",
+      "extension": "KazeRoadGuide",
+      "tags": ["event", "trigger", "entry"],
+      "dataBlueprint": {
+        "kind": "object",
+        "fields": {
+          "id": { "kind": "primitive", "type": "string" },
+          "name": { "kind": "primitive", "type": "string" },
+          "triggers": {
+            "kind": "list",
+            "modifiers": [
+              { "name": "help", "data": "此事件触发后执行的入口" }
+            ],
+            "type": {
+              "kind": "custom",
+              "modifiers": [{ "name": "entry", "data": "triggerable" }],
+              "editor": "ref",
+              "shape": { "kind": "primitive", "type": "string" }
+            }
+          }
+        }
+      },
+      "contextKeys": [],
+      "modifiers": []
+    },
+    {
+      "id": "kaze_navigation_stop_event",
+      "name": "kaze_navigation_stop_event",
+      "description": "当玩家的导航被停止时触发",
+      "color": "#FBB612",
+      "icon": "mdi:stop-circle",
+      "className": "com.kazemar.typewriter.entries.event.KazeNavigationStopEventEntry",
+      "extension": "KazeRoadGuide",
+      "tags": ["event", "trigger", "entry"],
+      "dataBlueprint": {
+        "kind": "object",
+        "fields": {
+          "id": { "kind": "primitive", "type": "string" },
+          "name": { "kind": "primitive", "type": "string" },
+          "triggers": {
+            "kind": "list",
+            "modifiers": [
+              { "name": "help", "data": "此事件触发后执行的入口" }
+            ],
+            "type": {
+              "kind": "custom",
+              "modifiers": [{ "name": "entry", "data": "triggerable" }],
+              "editor": "ref",
+              "shape": { "kind": "primitive", "type": "string" }
+            }
+          }
+        }
+      },
+      "contextKeys": [],
+      "modifiers": []
+    }
+  ],
+  "entryListeners": [
+    {
+      "entryBlueprintId": "kaze_navigation_start_event",
+      "entryClassName": "com.kazemar.typewriter.entries.event.KazeNavigationStartEventEntry",
+      "className": "com.kazemar.typewriter.entries.event.KazeNavigationStartEventEntryKt",
+      "methodName": "onNavigationStart",
+      "priority": "NORMAL",
+      "ignoreCancelled": false,
+      "arguments": [
+        "com.kazemar.kazeroadguide.event.NavigationStartEvent",
+        "com.typewritermc.core.entries.Query"
+      ]
+    },
+    {
+      "entryBlueprintId": "kaze_navigation_arrive_event",
+      "entryClassName": "com.kazemar.typewriter.entries.event.KazeNavigationArriveEventEntry",
+      "className": "com.kazemar.typewriter.entries.event.KazeNavigationArriveEventEntryKt",
+      "methodName": "onNavigationArrive",
+      "priority": "NORMAL",
+      "ignoreCancelled": false,
+      "arguments": [
+        "com.kazemar.kazeroadguide.event.NavigationArriveEvent",
+        "com.typewritermc.core.entries.Query"
+      ]
+    },
+    {
+      "entryBlueprintId": "kaze_navigation_stop_event",
+      "entryClassName": "com.kazemar.typewriter.entries.event.KazeNavigationStopEventEntry",
+      "className": "com.kazemar.typewriter.entries.event.KazeNavigationStopEventEntryKt",
+      "methodName": "onNavigationStop",
+      "priority": "NORMAL",
+      "ignoreCancelled": false,
+      "arguments": [
+        "com.kazemar.kazeroadguide.event.NavigationStopEvent",
+        "com.typewritermc.core.entries.Query"
+      ]
+    }
+  ],
+  "typewriterCommands": [],
+  "dependencyInjections": [],
+  "globalContextKeys": [],
+  "extension": {
+    "name": "KazeRoadGuide",
+    "shortDescription": "KazeRoadGuide 道路指引插件的 Typewriter 集成",
+    "description": "将 KazeRoadGuide 道路指引系统与 Typewriter 打字机插件完整集成，支持 Facts、Actions 和 Events。",
+    "engineVersion": "0.9.0-beta-171",
+    "channel": "NONE",
+    "paper": {},
+    "pluginVersion": "1.0.0",
+    "version": "1.0.0",
+    "namespace": "kazemar",
+    "dependencies": []
+  }
+}

@@ -1,0 +1,10 @@
+.gradle/
+.gradle-user-home/
+.gradle-user-home-2/
+.idea/
+.kotlin/
+build/
+out/
+*.iml
+*.bak
+libs/*.jar
